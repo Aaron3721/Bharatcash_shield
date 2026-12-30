@@ -134,10 +134,6 @@ Q: Can I use this for my actual business?
 
 A: This is a proof-of-concept demo. While the AI provides insights, please consult a qualified financial advisor for real business decisions.
 
-👥 Team
-Built with ❤️ for the hackathon by [Muzammil Ali Baig/Team FinMark].
-
-
 BharatCash Shield: Because every minute, and every business, counts. 🇮🇳
 
 
